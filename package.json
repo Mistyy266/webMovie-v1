@@ -1,0 +1,10 @@
+{
+    "dependencies": {
+        "bootstrap": "^5.3.8",
+        "sass": "^1.97.3"
+    },
+    "scripts": {
+        "sass": "sass scss/custom.scss css/custom.css",
+        "sass:watch": "sass --watch scss/custom.scss:css/custom.css"
+    }
+}

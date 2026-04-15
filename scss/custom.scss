@@ -1,0 +1,24 @@
+// Override variables SEBELUM import Bootstrap
+$container-max-widths: (
+    sm: 540px,
+    md: 720px,
+    lg: 960px,
+    xl: 1140px,
+    xxl: 1140px,
+);
+
+// Import Bootstrap
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+// Custom CSS kamu (kalau ada) taruh di bawah
+.card-img-top {
+    height: 360px; /* samakan tinggi semua gambar */
+    object-fit: cover; /* potong gambar biar proporsional */
+}
+
+.title-ellipsis {
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
